@@ -9,6 +9,3 @@ Here again, keys are displayed on the screen.
 
 
 
-## Layout Editor
-### cell value
-### file format
