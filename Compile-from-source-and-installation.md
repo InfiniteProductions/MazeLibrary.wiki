@@ -4,4 +4,12 @@ The project has been recently (on April 4th) to **MonoGame** 3.5(.1), which mean
 
 Download and extract source from he project page, open the solution with your editor, select build and voilà ! You're good to go.
 
-The default starting project is the Tic Tac Toe example, other project which can be used right away are MazeDisplay-Test and MazeShapeEditor.
+The default starting project is the _Tic Tac Toe_ example, other project which can be used right away are _MazeDisplay-Test_ and _MazeShapeEditor_. The first one simply opened up a game window with a summary of key you can use and show a maze randomly generated at run-time, so you could see how fast it is and if it can be use to your maze game project. The second one is a basic layout editor which can be use with maze to make other shapes than just a rectangular board, as you can use it to make a circle or a star of impassable walls maze will be generated inside.
+Here again, keys are displayed on the screen.
+
+## Maze Generation
+### Pick method
+
+## Layout Editor
+### cell value
+### file format
