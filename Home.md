@@ -1,6 +1,6 @@
 Welcome to the _MazeLibrary_ wiki!
 
-_MazeLibrary_ is divided in two parts:
+_MazeLibrary_ is divided in two parts:  
 1. the maze generation code itself, which can create both "compact" version (ie: line-wize) of the maze or a block-wize version (one cell = one block, wall fill one entire cell),  
 2. the maze display code using **MonoGame** Framework (can be use with **XNA** too if you need/want it)
 
