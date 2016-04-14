@@ -7,6 +7,6 @@ _MazeLibrary_ is divided in three parts:
 
 Plus an additional tool: the **maze layout editor**, which allow you to create area with "solid wall", where no maze corridors can be carved. Or in fact any kind of thing, cell value meaning is up to you (it can be spawn point, exit point, bonus, trap, monster or anything else.)
 
-The maze generator is display independent and can be use with any framework or display library.
+The maze generator is display (and most generally speaking everything-) independent and can be use with any framework or display library on any platform, as it is pure C#.
 
 The grid library can be use also to help you making board game (see included Tic Tac Toe example) or any kind of game which fit the entire screen, as scrolling/camera are not managed here.
