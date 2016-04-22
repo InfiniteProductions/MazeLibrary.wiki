@@ -15,10 +15,10 @@ The just call:
 To actually generate the maze itself using the Growing Tree algorithm.
 
 The maze generated is a 2D array which contains a line-wise representation of the maze as follow:
-`M[0]= 12 6 4 12 6 12 10 14 10 6  
-M[1]= 5 9 3 5 9 3 4 5 8 3  
-M[2]= 5 12 10 3 8 10 7 5 12 6  
-M[3]= 13 3 12 10 10 10 7 9 3 5  
+`M[0]= 12 6 4 12 6 12 10 14 10 6   
+M[1]= 5 9 3 5 9 3 4 5 8 3   
+M[2]= 5 12 10 3 8 10 7 5 12 6   
+M[3]= 13 3 12 10 10 10 7 9 3 5   
 M[4]= 5 12 7 12 2 12 11 10 6 5  
 M[5]= 5 5 5 5 12 3 12 6 1 5  
 M[6]= 5 1 5 5 9 6 5 9 10 3  
