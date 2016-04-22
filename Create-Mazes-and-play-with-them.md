@@ -49,3 +49,6 @@ Line-wise mazes
 details, how to deal with them
 
 Block-wise mazes  
+
+### Display maze
+Requirement: MonoGame (or XNA)
