@@ -51,6 +51,6 @@ details, how to deal with them
 ### Display maze
 Requirement: MonoGame (or XNA)
 
-### Reference
+## Reference
 
 Jamie Buck blog about maze generation
