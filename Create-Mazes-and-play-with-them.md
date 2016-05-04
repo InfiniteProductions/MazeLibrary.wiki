@@ -2,9 +2,7 @@
 
 In order to create a new maze, you just need to call the constructor as follow:
 
-`Maze myMaze;`
-
-`myMaze = new Maze(10, 10);`
+`Maze myMaze = new Maze(10, 10);`
 
 it will generate the base object which will hold a 10x10 cells basic maze.
 
@@ -45,10 +43,14 @@ cell value           meaning
 
 ### Pick method  
 
-Line-wise mazes  
+## Line-wise mazes  
 details, how to deal with them
 
-Block-wise mazes  
+## Block-wise mazes  
 
 ### Display maze
 Requirement: MonoGame (or XNA)
+
+### Reference
+
+Jamie Buck blog about maze generation
