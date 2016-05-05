@@ -42,6 +42,17 @@ cell value           meaning
 
 
 ### Pick method  
+The pick method define how the next carved cell is chosen among the candidate cells. See reference for more details about the standard pick method and how it affect the generated maze.
+The available pick methods are:
+* oldest
+* newest
+* random
+* cyclic
+* kit
+
+The first threes are explained deeply on Jamis Buck's maze page, so I won't repeat what he's great work on these.
+The _cyclic_ picking method took the first cell from the list, then the second, then the third and so on until the full list has been browse, then, it starts back at first, second, ... to the end. Creating infinite **cycles** from 0 to n, until the full list is empty.
+
 
 ## Line-wise mazes  
 details, how to deal with them
