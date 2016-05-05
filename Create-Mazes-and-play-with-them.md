@@ -48,12 +48,13 @@ The available pick methods are:
 * newest
 * random
 * cyclic
-* kit
+* Kit
 
 The first threes are explained deeply on Jamis Buck's maze page, so I won't repeat what he's great work on these.  
 
-The _cyclic_ picking method took the first cell from the list, then the second, then the third and so on until the full list has been browse, then, it starts back at first, second, ... to the end. Creating infinite **cycles** from 0 to n, until the full list is empty. Note the method itself doesn't care about cell list content, we just use an **index** here, and this index "moves" from 0 to _n_, _n_ = number of items in the list **WHEN** the cell is picked.
+The _cyclic_ picking method took the first cell from the list, then the second, then the third and so on until the full list has been browse, then, it starts back at first, second, ... to the end. Creating infinite **cycles** from 0 to n, until the full list is empty. Note the method itself doesn't care about cell list content, we just use an **index** here, and this index "moves" from 0 to _n_, _n_ = number of items in the list **WHEN** the cell is picked.  
 
+The _Kit_ picking method is similar in spirit to the previous method, except instead of starting again from 0, it start from _n_ down to zero, then start a new full cycle again. Does this ring a bell ? The name comes from Kinght Raider (truly) smart car named K.I.T.T. (a Pontiac Firebird Trans Am 1982, then a Ford Mustang Shelby GT500 KR), guess it has loose a T on it's way there.
 
 ## Line-wise mazes  
 details, how to deal with them
