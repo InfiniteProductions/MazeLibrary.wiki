@@ -53,4 +53,4 @@ Requirement: MonoGame (or XNA)
 
 ## Reference
 
-Jamie Buck blog about maze generation
+Jamis Buck's [blog about maze generation](http://weblog.jamisbuck.org/2011/2/7/maze-generation-algorithm-recap), and this [page](http://weblog.jamisbuck.org/2015/10/31/mazes-blockwise-geometry.html) on how to build blockwise maze from linewise ones.
