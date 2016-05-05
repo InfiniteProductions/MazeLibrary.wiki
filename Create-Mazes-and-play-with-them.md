@@ -50,8 +50,9 @@ The available pick methods are:
 * cyclic
 * kit
 
-The first threes are explained deeply on Jamis Buck's maze page, so I won't repeat what he's great work on these.
-The _cyclic_ picking method took the first cell from the list, then the second, then the third and so on until the full list has been browse, then, it starts back at first, second, ... to the end. Creating infinite **cycles** from 0 to n, until the full list is empty.
+The first threes are explained deeply on Jamis Buck's maze page, so I won't repeat what he's great work on these.  
+
+The _cyclic_ picking method took the first cell from the list, then the second, then the third and so on until the full list has been browse, then, it starts back at first, second, ... to the end. Creating infinite **cycles** from 0 to n, until the full list is empty. Note the method itself doesn't care about cell list content, we just use an **index** here, and this index "moves" from 0 to _n_, _n_ = number of items in the list **WHEN** the cell is picked.
 
 
 ## Line-wise mazes  
