@@ -1,8 +1,14 @@
+## Preparation
+
+First you need to compile MazeLibrary to your platform/processor/dotnet version (ex: dotnet 4.5 to use it with MonoGame 3.5).
+
 ## Maze Generation
 
 In order to create a new maze, you just need to call the constructor as follow:
 
-`Maze myMaze = new Maze(10, 10);`
+`using MazeLib;
+
+Maze myMaze = new Maze(10, 10);`
 
 it will generate the base object which will hold a 10x10 cells basic maze.
 
