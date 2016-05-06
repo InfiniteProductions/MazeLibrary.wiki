@@ -6,9 +6,9 @@ First you need to compile MazeLibrary to your platform/processor/dotnet version 
 
 In order to create a new maze, you just need to call the constructor as follow:
 
-`using MazeLib;
+`using MazeLib;`
 
-Maze myMaze = new Maze(10, 10);`
+`Maze myMaze = new Maze(10, 10);`
 
 it will generate the base object which will hold a 10x10 cells basic maze.
 
