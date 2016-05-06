@@ -1,6 +1,6 @@
 ## Preparation
 
-First you need to compile MazeLibrary to your platform/processor/dotnet version (ex: dotnet 4.5 to use it with MonoGame 3.5).
+First you need to compile MazeLibrary to your platform/processor/dotnet version (ex: dotnet 4.5 to use it with MonoGame 3.5) and add it to your project's references (see your editor/tool for how to do it).
 
 ## Maze Generation
 
@@ -64,10 +64,10 @@ The _cyclic_ picking method took the first cell from the list, then the second, 
 
 The _Kit_ picking method is similar in spirit to the previous method, except instead of starting again from 0, it start from _n_ down to zero, then start a new full cycle again. Does this ring a bell ? The name comes from Kinght Raider (truly) smart car named K.I.T.T. (a Pontiac Firebird Trans Am 1982, then a Ford Mustang Shelby GT500 KR), guess it has loose a T on it's way there.
 
-## Line-wise mazes  
+## Linewise mazes  
 details, how to deal with them
 
-## Block-wise mazes  
+## Blockwise mazes  
 
 ### Display maze
 Requirement: MonoGame (or XNA)
