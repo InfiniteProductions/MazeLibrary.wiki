@@ -69,6 +69,8 @@ details, how to deal with them
 
 ## Blockwise mazes  
 
+Blockwise mazes are 
+
 ### Display maze
 Requirement: MonoGame (or XNA)
 
