@@ -10,7 +10,7 @@ In order to create a new maze, you just need to call the constructor as follow:
 
 `Maze myMaze = new Maze(10, 10);`
 
-it will generate the base object which will hold a 10x10 cells basic maze.
+it will generate the base object which will hold a 10x10 _cells_(1) basic maze.
 
 The just call:
 
@@ -46,6 +46,8 @@ cell value           meaning
   
 15                   closed cell (may not be possible, depending on picking method)  
 
+
+(1) the word "cell" here means an open passage with up to four line walls around it.
 
 ### Pick method  
 The pick method define how the next carved cell is chosen among the candidate cells. See reference for more details about the standard pick method and how it affect the generated maze.
